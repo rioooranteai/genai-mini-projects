@@ -5,16 +5,6 @@
 
 ---
 
-## 🎯 Status Proyek Saat Ini
-Saat ini, proyek sedang dalam tahap pengembangan fitur baru untuk memungkinkan pengguna memilih bahasa dalam pembuatan alasan izin kerja yang lucu. Fokus utama meliputi:
-
-1. **🌍 Penambahan Fitur Pemilihan Bahasa**  
-   - 🔹 Mengintegrasikan opsi bahasa ke dalam UI menggunakan Streamlit.  
-   - 🔹 Memodifikasi prompt untuk mendukung berbagai bahasa.  
-   - 🔹 Menyesuaikan pipeline LLM agar dapat menghasilkan alasan dalam bahasa yang dipilih.
-
----
-
 ## 📌 1. Overview  
 Proyek ini bertujuan untuk menghasilkan alasan izin kerja yang lucu dan absurd menggunakan model bahasa dari OpenAI yang diintegrasikan dengan LangChain dan Streamlit. Pengguna dapat memilih profesi, kategori alasan, media pengiriman, serta bahasa, sehingga alasan yang dihasilkan lebih relevan dan sesuai dengan konteks pengguna. 🤖💬
 
